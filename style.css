@@ -2,3 +2,25 @@ li{
     text-align: center;
     text-decoration: none;
 }
+
+.pic{
+    align-items: center;
+    border: 10px;
+
+}
+
+nav{
+    background-color: pink;
+    color: black;
+}
+
+section{
+    background-color: aquamarine;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+}
